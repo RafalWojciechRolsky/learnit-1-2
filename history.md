@@ -21,3 +21,24 @@
    21  git init 
    22  git lg
    23  history > history.md
+   24  cat ./history.md 
+   25  git add . 
+   26  git commit -m "init repo"
+   27  git global
+   28  git config 
+   29  git config user.name
+   30  git config user.mail
+   31  git s
+   32  git lg
+   33  git config --global alias.amend "commit --amend --no-edit"
+   34  git config --global alias.undo "reset HEAD~1 --mixed"
+   35  echo "test" > test.md
+   36  git amend
+   37  git status
+   38  git add .
+   39  git amend
+   40  git s
+   41  git lg
+   42  git config --global user.name "Rafał Majewski"
+   43  git config --global user.mail "raaf.em@gmail.com"
+   44  history > ./history.md 
