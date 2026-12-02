@@ -1,0 +1,1 @@
+DevOps to kultura i zestaw praktyk łączących tworzenie oprogramowania (Dev) z jego eksploatacją (Ops), którego celem jest szybsze, częstsze i pewniejsze dostarczanie zmian na produkcję, głównie przez automatyzację, współpracę i mierzenie efektów

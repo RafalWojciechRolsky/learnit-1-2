@@ -1,0 +1,13 @@
+1.7M	/var/backups
+141M	/var/cache
+40K	/var/crash
+193M	/var/lib
+4.0K	/var/local
+0	/var/lock
+21M	/var/log
+4.0K	/var/mail
+4.0K	/var/opt
+0	/var/run
+16K	/var/spool
+20K	/var/tmp
+68K	/var/www

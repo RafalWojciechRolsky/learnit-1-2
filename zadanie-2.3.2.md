@@ -1,0 +1,11 @@
+file:/home/rosky/.gitconfig	user.mail=raaf.em@gmail.com
+file:/home/rosky/.gitconfig	user.name=Rafał Majewski
+file:/home/rosky/.gitconfig	user.email=raaf.em@gmail.com
+file:/home/rosky/.gitconfig	alias.s=status -s
+file:/home/rosky/.gitconfig	alias.lg=log --oneline --graph --decorate
+file:/home/rosky/.gitconfig	alias.amend=commit --amend --no-edit
+file:/home/rosky/.gitconfig	alias.undo=reset HEAD~1 --mixed
+file:.git/config	core.repositoryformatversion=0
+file:.git/config	core.filemode=true
+file:.git/config	core.bare=false
+file:.git/config	core.logallrefupdates=true
